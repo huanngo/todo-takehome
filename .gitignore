@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+*.sln.DotSettings.user
+.vs/
+appsettings.Development.json
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+frontend/.vite/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
